@@ -167,4 +167,24 @@ export default function Services(){return <main><PageHero eyebrow="Services" tit
 </div>
 </div>
 </section>
+<section className="section section-soft">
+  <div className="container">
+    <div className="section-heading">
+      <span className="eyebrow">AI &amp; Human Live Chat</span>
+      <h2>Live chat designed for small businesses.</h2>
+      <p>
+        Discover how BSC Live Chat helps your business answer
+        customer questions, capture leads and book appointments.
+      </p>
+    </div>
+    <div className="button-row">
+      <Link className="button" href="/live-chat/human-ai">
+        Explore AI &amp; Human Live Chat
+      </Link>
+      <Link className="text-link" href="/free-trial?plan=free">
+        Apply for 6 Months Free
+      </Link>
+    </div>
+  </div>
+</section>
 <Cta/></main>}
