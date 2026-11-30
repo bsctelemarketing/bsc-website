@@ -1,11 +1,11 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, CheckList } from "@/components/page-shell";
 
 export const metadata: Metadata = {
-  title: "AI & Human Live Chat for Small Businesses",
+  title: "Human + AI Live Chat & Appointment Booking",
   description:
-    "Turn website visitors into customers with Human + AI live chat, automatic appointment booking and lead capture. Apply for 6 months free with BSC Live Chat.",
+    "Combine human live chat, automatic AI responses, lead capture and AI appointment booking with BSC Live Chat. Apply for our 6-month free plan.",
   alternates: {
     canonical: "https://www.bsctelemarketing.com/live-chat/human-ai",
   },
@@ -49,7 +49,7 @@ export default function HumanAiLiveChat() {
     <main>
       <PageHero
         eyebrow="AI & Human Live Chat for Small Businesses"
-        title="Turn Website Visitors Into Leads and Appointments"
+        title="Human + AI Live Chat and Appointment Booking for Small Businesses"
         text="Answer customer questions, capture inquiries, and book appointments through your website. BSC combines live chat for your team with automatic AI responses, helping you assist visitors even when your staff is unavailable."
       />
 

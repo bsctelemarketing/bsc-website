@@ -12,6 +12,13 @@ export default function Home(){return <main><section className="hero"><div class
     <div className="split">
       <div>
         <h3>Let customers book at their convenience</h3>
+<p>
+  Discover how our{" "}
+  <Link className="text-link" href="/live-chat/human-ai">
+    Human + AI Live Chat and Appointment Booking
+  </Link>{" "}
+  solution helps businesses engage website visitors, capture leads and schedule appointments.
+</p>
         <p>BSC checks available appointment times based on your business hours and existing bookings. Customers choose a suitable time and submit their contact details.</p>
         <CheckList items={[
           "AI-assisted and self-service appointment booking",
