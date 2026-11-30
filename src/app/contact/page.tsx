@@ -3,7 +3,12 @@ import { InquiryForm } from "@/components/inquiry-form";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact",
+  title: "Contact BSC Live Chat",
+  description:
+    "Contact Business Solution Center to learn about human live chat, automatic AI responses, appointment booking, our 6-month free plan and partnership opportunities.",
+  alternates: {
+    canonical: "https://www.bsctelemarketing.com/contact",
+  },
 };
 
 type ContactPageProps = {
