@@ -1,7 +1,27 @@
 import { CheckList, PageHero } from "@/components/page-shell";
 import { InquiryForm } from "@/components/inquiry-form";
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "Free Trial & Free Plan Application" };
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<{ plan?: string }>;
+}): Promise<Metadata> {
+  const isFree = (await searchParams).plan === "free";
+
+  return {
+    title: isFree
+      ? "6 Months Free Human + AI Live Chat"
+      : "15-Day Free Live Chat Trial",
+    description: isFree
+      ? "Apply for 6 months of free BSC Live Chat with 25 automatic AI responses per month, unlimited human chats and one agent seat. No automatic paid conversion."
+      : "Try BSC Human + AI Live Chat for 15 days. Discover human live chat, automatic AI responses, lead capture and appointment booking.",
+    alternates: {
+      canonical: isFree
+        ? "https://www.bsctelemarketing.com/free-trial?plan=free"
+        : "https://www.bsctelemarketing.com/free-trial",
+    },
+  };
+}
 export default async function Trial({ searchParams }: { searchParams: Promise<{ plan?: string }> }) {
   const isFree = (await searchParams).plan === "free";
   return <main>
