@@ -1,10 +1,12 @@
 import { ImageResponse } from "next/og";
 
 export const alt = "BSC Human + AI Live Chat and Appointment Booking";
+
 export const size = {
   width: 1200,
   height: 630,
 };
+
 export const contentType = "image/png";
 
 export default function Image() {
@@ -15,25 +17,43 @@ export default function Image() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "center",
+          alignItems: "center",
           width: "100%",
           height: "100%",
           background: "#0c2340",
           color: "#ffffff",
-          padding: "65px",
+          borderTop: "10px solid #4f46e5",
+          textAlign: "center",
         }}
       >
-        <div style={{ fontSize: 30, color: "#93c5fd" }}>
+        <div
+          style={{
+            fontSize: 30,
+            fontWeight: 600,
+            color: "#93c5fd",
+          }}
+        >
           BSC LIVE CHAT
         </div>
 
         <div
           style={{
-            fontSize: 58,
+            fontSize: 52,
             fontWeight: 700,
             marginTop: 25,
           }}
         >
-          Human + AI Live Chat & Appointment Booking
+          Human + AI Live Chat
+        </div>
+
+        <div
+          style={{
+            fontSize: 46,
+            fontWeight: 700,
+            marginTop: 8,
+          }}
+        >
+          Appointment Booking
         </div>
 
         <div
@@ -43,7 +63,17 @@ export default function Image() {
             marginTop: 25,
           }}
         >
-          Human Live Chat | AI Responses | Lead Capture
+          Human Chat | AI Responses
+        </div>
+
+        <div
+          style={{
+            fontSize: 27,
+            color: "#cbd5e1",
+            marginTop: 5,
+          }}
+        >
+          Lead Capture
         </div>
 
         <div
@@ -51,12 +81,11 @@ export default function Image() {
             display: "flex",
             background: "#16a34a",
             color: "#ffffff",
-            fontSize: 36,
+            fontSize: 38,
             fontWeight: 700,
-            padding: "15px 30px",
+            padding: "15px 35px",
             borderRadius: 12,
-            marginTop: 35,
-            alignSelf: "flex-start",
+            marginTop: 30,
           }}
         >
           6 Months Free
@@ -64,9 +93,9 @@ export default function Image() {
 
         <div
           style={{
-            fontSize: 24,
+            fontSize: 26,
             color: "#cbd5e1",
-            marginTop: 30,
+            marginTop: 25,
           }}
         >
           www.bsctelemarketing.com
