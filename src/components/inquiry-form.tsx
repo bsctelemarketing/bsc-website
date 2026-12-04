@@ -23,12 +23,11 @@ export function InquiryForm({
     setStatus("sending");
     const form = event.currentTarget;
     const data = new FormData(form);
-    data.set("request_type", isFree ? "6-Month Free Plan Application - Pending BSC Admin Approval" : isTrial ? "15-Day Free Trial" : "Contact Request");
-    data.set("_subject", isFree ? "New BSC Live Chat 6-Month Free Plan Application" : isTrial ? "New BSC Live Chat Free Trial Request" : "New BSC Live Chat Contact Request");
+    data.set("request_type", isFree ? "Free Plan Application" : isTrial ? "15-Day Free Trial" : "Contact Request");
+    data.set("_subject", isFree ? "New BSC Application" : isTrial ? "New BSC Live Chat Free Trial Request" : "New BSC Live Chat Contact Request");
     if (isFree) {
       data.set("plan", "6-Month Free Plan");
-      data.set("free_plan_features", "US$0/month for 6 months; 25 automatic AI responses/month; unlimited human chats; 1 agent seat; BSC Admin approval required");
-      data.set("approval_status", "Pending BSC Admin Review");
+      data.set("approval_status", "Pending");
     }
     try {
       const response = await fetch(form.action, { method: "POST", body: data, headers: { Accept: "application/json" } });
@@ -60,7 +59,7 @@ export function InquiryForm({
   }
 
   return (
-    <form className="form-card control-panel" action="https://formspree.io/f/myeyjqyr" method="POST" onSubmit={submit}>
+    <form className="form-card control-panel" action={isFree ? "https://formspree.io/f/xgaywbgp" : "https://formspree.io/f/myeyjqyr"} method="POST" onSubmit={submit}>
       {isFree && <div className="field full"><strong>{isDanish ? "Gratis – 0 USD/måned i 6 måneder" : "Free – US$0/month for 6 months"}</strong><p>{isDanish ? "25 automatiske AI-svar pr. måned, ubegrænsede chats med medarbejdere og 1 brugerplads. Kræver godkendelse fra BSC Admin. Ingen automatisk overgang til en betalingsplan." : "25 automatic AI responses per month, unlimited human chats, and 1 agent seat. Subject to BSC Admin approval. No automatic conversion to a paid plan."}</p></div>}
       <div className="field"><label htmlFor={`${kind}-name`}>{isDanish ? "Fulde navn" : "Full name"}</label><input id={`${kind}-name`} name="name" required maxLength={100}/></div>
       <div className="field"><label htmlFor={`${kind}-company`}>{isDanish ? "Virksomhedsnavn" : "Company name"}</label><input id={`${kind}-company`} name="company" required maxLength={120}/></div>
