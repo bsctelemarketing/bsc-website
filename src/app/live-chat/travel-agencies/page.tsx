@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, CheckList } from "@/components/page-shell";
 
 export const metadata: Metadata = {
   title: "Live Chat & AI Appointment Booking for Travel Agencies",
   description:
-    "Capture travel inquiries, answer customer questions and schedule travel consultations with BSC Human + AI Live Chat. Apply for 6 months free.",
+    "Capture travel inquiries, answer customer questions and schedule travel consultations with BSC Human + AI Live Chat. Start your 2-month free trial.",
   alternates: {
     canonical: "https://www.bsctelemarketing.com/live-chat/travel-agencies",
   },
@@ -65,8 +65,8 @@ export default function TravelAgenciesLiveChatPage() {
             ]}/>
 
             <div className="button-row">
-              <Link className="button" href="/free-trial?plan=free">
-                Apply for 6 Months Free
+              <Link className="button" href="/free-trial">
+                Start Your 2-Month Free Trial
               </Link>
 
               <Link className="text-link" href="/pricing">
@@ -485,19 +485,19 @@ export default function TravelAgenciesLiveChatPage() {
       <section className="section section-soft">
         <div className="container split">
           <div>
-            <span className="eyebrow">6 Months Free</span>
+            <span className="eyebrow">2 Months Free - Real Time to See Real Results</span>
             <h2>Try BSC Live Chat for your travel agency.</h2>
 
             <p>
               Eligible travel agencies can apply
-              for six months of free live chat
+              for two months of free live chat
               without committing to a paid
               monthly subscription.
             </p>
 
             <div className="button-row">
-              <Link className="button" href="/free-trial?plan=free">
-                Apply for 6 Months Free
+              <Link className="button" href="/free-trial">
+                Start Your 2-Month Free Trial
               </Link>
 
               <Link className="text-link" href="/pricing">
@@ -507,12 +507,12 @@ export default function TravelAgenciesLiveChatPage() {
           </div>
 
           <div className="control-panel">
-            <h3>What is included in the Free Plan?</h3>
+            <h3>What is included in the 2-month free trial?</h3>
 
             <CheckList items={[
-              "$0 per month for 6 months",
-              "25 automatic AI responses per month",
-              "Unlimited human live chats",
+              "$0 monthly subscription fee for 2 months",
+              "30 automatic AI responses per month",
+              "Unlimited human live chats on eligible plans",
               "1 agent seat",
               "Website live chat widget",
               "No fixed contract",
@@ -523,8 +523,7 @@ export default function TravelAgenciesLiveChatPage() {
             <p>
               When your monthly AI allowance is used,
               automatic AI responses stop until the
-              allowance resets. Human live chats
-              remain unlimited.
+              allowance resets. Human live chats remain unlimited on eligible plans.
             </p>
 
             <p>
@@ -622,13 +621,13 @@ export default function TravelAgenciesLiveChatPage() {
               <h3>Is there a free live chat plan for travel agencies?</h3>
               <p>
                 Yes. Eligible travel agencies can apply
-                for six months of free live chat,
+                for two months of free live chat,
                 subject to BSC approval and plan conditions.
               </p>
             </article>
 
             <article className="info-card">
-              <h3>What happens after the six-month free plan?</h3>
+              <h3>What happens after the 2-month free trial?</h3>
               <p>
                 Your travel agency can decide whether
                 to continue with an available paid plan.
@@ -639,7 +638,7 @@ export default function TravelAgenciesLiveChatPage() {
           </div>
 
           <div className="button-row" style={{marginTop:"32px"}}>
-            <Link className="button" href="/free-trial?plan=free">
+            <Link className="button" href="/free-trial">
               Apply for Free Live Chat
             </Link>
 
@@ -660,3 +659,15 @@ export default function TravelAgenciesLiveChatPage() {
     </main>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+

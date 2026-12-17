@@ -1,11 +1,11 @@
-import { PageHero } from "@/components/page-shell";
+﻿import { PageHero } from "@/components/page-shell";
 import { InquiryForm } from "@/components/inquiry-form";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Contact BSC Live Chat",
   description:
-    "Contact Business Solution Center to learn about human live chat, automatic AI responses, appointment booking, our 6-month free plan and partnership opportunities.",
+    "Contact Business Solution Center to learn about human live chat, automatic AI responses, appointment booking, our 2-month free trial and partnership opportunities.",
   alternates: {
     canonical: "https://www.bsctelemarketing.com/contact",
   },
@@ -46,7 +46,7 @@ export default async function Contact({
 
             <p>
               Questions about services, pricing, installation or the
-              15-day free trial? We&apos;re ready to help.
+              2-month free trial with 30 automatic AI responses per month? We&apos;re ready to help.
             </p>
 
             <div className="contact-item">
@@ -85,3 +85,4 @@ export default async function Contact({
     </main>
   );
 }
+

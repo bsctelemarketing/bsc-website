@@ -1,4 +1,4 @@
-import { ImageResponse } from "next/og";
+﻿import { ImageResponse } from "next/og";
 
 export const alt = "BSC Human + AI Live Chat and Appointment Booking";
 
@@ -88,7 +88,7 @@ export default function Image() {
             marginTop: 30,
           }}
         >
-          6 Months Free
+          2 Months Free
         </div>
 
         <div

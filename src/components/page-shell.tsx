@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 
 export function PageHero({
   eyebrow,
@@ -40,8 +40,8 @@ export function Cta({
   const finalText =
     text ??
     (isDanish
-      ? "Start din 15-dages gratis prøveperiode. Ingen langsigtet binding."
-      : "Start your 15-day free trial. No long-term commitment required.");
+      ? "Start din gratis prøveperiode på 2 måneder. Ingen langsigtet binding."
+      : "Start your 2-month free trial. No long-term commitment required.");
 
   return (
     <section className="cta">

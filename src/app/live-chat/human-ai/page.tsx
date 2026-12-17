@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, CheckList } from "@/components/page-shell";
 
 export const metadata: Metadata = {
   title: "Human + AI Live Chat & Appointment Booking",
   description:
-    "Combine human live chat, automatic AI responses, lead capture and AI appointment booking with BSC Live Chat. Apply for our 6-month free plan.",
+    "Combine human live chat, automatic AI responses, lead capture and AI appointment booking with BSC Live Chat. Start your 2-month free trial.",
   alternates: {
     canonical: "https://www.bsctelemarketing.com/live-chat/human-ai",
   },
@@ -56,8 +56,8 @@ export default function HumanAiLiveChat() {
       <section className="section">
         <div className="container">
           <div className="button-row">
-            <Link className="button" href="/free-trial?plan=free">
-              Apply for 6 Months Free
+            <Link className="button" href="/free-trial">
+              Start Your 2-Month Free Trial
             </Link>
             <Link className="text-link" href="/pricing">
               View Pricing
@@ -138,7 +138,7 @@ export default function HumanAiLiveChat() {
         <div className="container">
           <div className="control-panel">
             <span className="eyebrow">Special Promotional Offer</span>
-            <h2>Get 6 Months of Free Live Chat</h2>
+            <h2>Get 2 Months of Free Live Chat</h2>
             <p>
               Apply for free access to BSC Live Chat and discover
               how Human + AI customer conversations can help
@@ -146,9 +146,9 @@ export default function HumanAiLiveChat() {
             </p>
 
             <CheckList items={[
-              "$0 monthly subscription fee for six months",
-              "25 automatic AI responses per month",
-              "Unlimited human live chats",
+              "$0 monthly subscription fee for 2 months",
+              "30 automatic AI responses per month",
+              "Unlimited human live chats on eligible plans",
               "One agent seat",
               "No credit card required",
               "Subject to BSC Admin approval",
@@ -156,14 +156,14 @@ export default function HumanAiLiveChat() {
             ]}/>
 
             <p>
-              After six months, choose whether to continue
+              After two months, choose whether to continue
               with a paid plan or discontinue the service
               without obligation.
             </p>
 
             <div className="button-row">
-              <Link className="button" href="/free-trial?plan=free">
-                Apply for 6 Months Free
+              <Link className="button" href="/free-trial">
+                Start Your 2-Month Free Trial
               </Link>
               <Link className="text-link" href="/contact">
                 Contact Our Team
@@ -187,3 +187,16 @@ export default function HumanAiLiveChat() {
     </main>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+
+

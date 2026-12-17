@@ -44,7 +44,7 @@ export default function TermsOfService() {
 
             <h2>3. Free Trial</h2>
             <p>
-              Eligible new customers may receive a 15-day free trial.
+              Eligible new customers may receive a 2-month free trial.
               The trial allows customers to evaluate available
               features before deciding whether to subscribe.
               Trial eligibility and available features may vary.
@@ -198,4 +198,5 @@ export default function TermsOfService() {
     </main>
   );
 }
+
 

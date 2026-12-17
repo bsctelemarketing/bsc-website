@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, CheckList } from "@/components/page-shell";
 
 export const metadata: Metadata = {
   title: "Live Chat & AI Appointment Booking for Plumbers",
   description:
-    "Capture plumbing service requests, answer customer questions and schedule appointments with BSC Human + AI Live Chat. Apply for 6 months free.",
+    "Capture plumbing service requests, answer customer questions and schedule appointments with BSC Human + AI Live Chat. Start your 2-month free trial.",
   alternates: {
     canonical: "https://www.bsctelemarketing.com/live-chat/plumbers",
   },
@@ -181,11 +181,11 @@ export default function PlumbersLiveChatPage() {
           </div>
 
           <div className="control-panel">
-            <h3>Try BSC Live Chat free for 6 months</h3>
+            <h3>Try BSC Live Chat free for 2 months</h3>
 
             <CheckList items={[
-              "25 automatic AI responses per month",
-              "Unlimited human live chats",
+              "30 automatic AI responses per month",
+              "Unlimited human live chats on eligible plans",
               "1 agent seat",
               "No fixed contract",
               "No automatic conversion to a paid plan",
@@ -198,8 +198,8 @@ export default function PlumbersLiveChatPage() {
             </p>
 
             <div className="button-row">
-              <Link className="button" href="/free-trial?plan=free">
-                Apply for 6 Months Free
+              <Link className="button" href="/free-trial">
+                Start Your 2-Month Free Trial
               </Link>
 
               <Link className="text-link" href="/pricing">
@@ -254,7 +254,7 @@ export default function PlumbersLiveChatPage() {
               <h3>Is there a free live chat plan for plumbers?</h3>
               <p>
                 Yes. Eligible plumbing businesses can apply
-                for six months of free live chat, subject to
+                for two months of free live chat, subject to
                 BSC approval and plan conditions.
               </p>
             </article>
@@ -263,14 +263,13 @@ export default function PlumbersLiveChatPage() {
               <h3>What happens after the monthly AI allowance is used?</h3>
               <p>
                 Automatic AI responses stop until the allowance
-                resets, but unlimited human live chats continue
-                under the Free Plan.
+                resets, but unlimited human live chats continue on eligible plans during the free trial.
               </p>
             </article>
           </div>
 
           <div className="button-row" style={{marginTop:"32px"}}>
-            <Link className="button" href="/free-trial?plan=free">
+            <Link className="button" href="/free-trial">
               Apply for Free Live Chat
             </Link>
 
@@ -287,3 +286,15 @@ export default function PlumbersLiveChatPage() {
     </main>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+

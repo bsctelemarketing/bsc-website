@@ -1,4 +1,4 @@
-import { PageHero } from "@/components/page-shell";
+﻿import { PageHero } from "@/components/page-shell";
 import { InquiryForm } from "@/components/inquiry-form";
 import type { Metadata } from "next";
 
@@ -41,7 +41,7 @@ export default async function Contact({
 
             <p>
               Har I spørgsmål om tjenester, priser, installation eller den
-              15-dages gratis prøveperiode? Vi er klar til at hjælpe.
+              gratis prøveperiode på 2 måneder med 30 automatiske AI-svar pr. måned? Vi er klar til at hjælpe.
             </p>
 
             <div className="contact-item">

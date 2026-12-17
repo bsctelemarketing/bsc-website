@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { Cta, CheckList, PageHero } from "@/components/page-shell";
 import type { Metadata } from "next";
 
@@ -12,7 +12,7 @@ export default function Services() {
       <PageHero
         eyebrow="Tjenester"
         title="Fleksibel livechat til den måde, I arbejder på."
-        text="Kombinér menneskelig support med praktiske AI-værktøjer for at give alle besøgende på hjemmesiden hurtigere og mere hjælpsomme svar."
+        text="Kombinér menneskelig support med praktiske AI-værktøjer for at give alle besøgende på hjemmesiden hurtigere og mere hjælpsomme svar. 2 måneder gratis - tid til at opleve reelle resultater. Prøveperioden inkluderer 30 automatiske AI-svar pr. måned."
       />
 
       <section className="section">
@@ -150,7 +150,7 @@ export default function Services() {
               "Saml alle bookingforespørgsler ét sted"
             ]}/>
             <div className="button-row">
-              <Link className="button" href="/da/free-trial">Prøv gratis i 15 dage</Link>
+              <Link className="button" href="/da/free-trial">Prøv gratis i 2 måneder</Link>
               <Link className="text-link" href="/da/how-it-works">Se hvordan det fungerer →</Link>
             </div>
           </div>
@@ -196,7 +196,7 @@ export default function Services() {
 
     <div className="button-row" style={{marginTop:"32px"}}>
       <Link className="button" href="/da/free-trial">
-        Prøv gratis i 15 dage
+        Prøv gratis i 2 måneder
       </Link>
     </div>
   </div>
@@ -215,7 +215,7 @@ export default function Services() {
 <h3>Kundetilfredshedsundersøgelser efter chatten</h3>
 <p>Når en agent afslutter en chatsamtale, kan den besøgende bedømme oplevelsen med 1 til 5 stjerner, angive om problemet blev løst og skrive en kommentar.</p>
 <CheckList items={["Indsaml feedback efter afsluttede chatsamtaler","Følg den gennemsnitlige kundebedømmelse","Se løsningsprocent og antal femstjernede bedømmelser","Læs kommentarer og se hvilken agent der håndterede samtalen","Brug kundernes feedback til at forbedre servicen"]}/>
-<Link className="text-link" href="/da/free-trial">Start din gratis prøveperiode på 15 dage →</Link>
+<Link className="text-link" href="/da/free-trial">Start din gratis prøveperiode på 2 måneder →</Link>
 </div>
 </div>
 <div className="control-panel" style={{marginTop:"32px",padding:"24px"}}>
@@ -229,3 +229,5 @@ export default function Services() {
     </main>
   );
 }
+
+

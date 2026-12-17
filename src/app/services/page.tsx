@@ -1,6 +1,6 @@
 import Link from "next/link";
 import {Cta,CheckList,PageHero} from "@/components/page-shell";import type {Metadata} from "next";export const metadata:Metadata={title:"Services"};
-export default function Services(){return <main><PageHero eyebrow="Services" title="Flexible live chat for the way you work." text="Combine human support and practical AI tools to give every website visitor a faster, more helpful response."/><section className="section"><div className="container content-grid">{[["Self-Service Human + AI","Your own staff answer chats from secure client accounts while AI helps with automatic responses and reply suggestions."],["BSC Human Chat Agents","Let trained BSC agents handle visitor conversations, collect information and deliver qualified opportunities."],["24/7 AI Assistant","Keep responding outside business hours with an AI assistant informed by your approved business information."],["Lead Capture & Reporting","Organize conversations and capture the contact details your team needs for timely follow-up."],["AI Appointment Booking","Let visitors book appointments through AI conversations or a self-service booking form, 24/7."]].map(([t,d])=><article className="info-card" key={t}><h3>{t}</h3><p>{d}</p><CheckList items={t==="Self-Service Human + AI"?["Chat-enabled staff accounts","AI usage visibility","Conversation history"]:["Professional visitor support","Clear business workflows","Simple onboarding"]}/></article>)}</div></section><section className="section section-soft">
+export default function Services(){return <main><PageHero eyebrow="Services" title="Flexible live chat for the way you work." text="Combine human support and practical AI tools to give every website visitor a faster, more helpful response. 2 Months Free - Real Time to See Real Results. Experience human live chat, AI assistance and automated appointment booking before deciding to continue. The 2-month free trial includes 30 automatic AI responses per month."/><section className="section"><div className="container content-grid">{[["Self-Service Human + AI","Your own staff answer chats from secure client accounts while AI helps with automatic responses and reply suggestions."],["BSC Human Chat Agents","Let trained BSC agents handle visitor conversations, collect information and deliver qualified opportunities."],["24/7 AI Assistant","Keep responding outside business hours with an AI assistant informed by your approved business information."],["Lead Capture & Reporting","Organize conversations and capture the contact details your team needs for timely follow-up."],["AI Appointment Booking","Let visitors book appointments through AI conversations or a self-service booking form, 24/7."]].map(([t,d])=><article className="info-card" key={t}><h3>{t}</h3><p>{d}</p><CheckList items={t==="Self-Service Human + AI"?["Chat-enabled staff accounts","AI usage visibility","Conversation history"]:["Professional visitor support","Clear business workflows","Simple onboarding"]}/></article>)}</div></section><section className="section section-soft">
   <div className="container">
     <div className="section-heading">
       <span className="eyebrow">AI Appointment Booking</span>
@@ -67,7 +67,7 @@ export default function Services(){return <main><PageHero eyebrow="Services" tit
 
     <div className="button-row" style={{marginTop:"32px"}}>
       <Link className="button" href="/free-trial">
-        Start 15-Day Free Trial
+        Start Your 2-Month Free Trial
       </Link>
     </div>
   </div>
@@ -94,7 +94,7 @@ export default function Services(){return <main><PageHero eyebrow="Services" tit
         "Keep appointment requests organized"
       ]}/>
       <div className="button-row">
-        <Link className="button" href="/free-trial">Start 15-Day Free Trial</Link>
+        <Link className="button" href="/free-trial">Start Your 2-Month Free Trial</Link>
         <Link className="text-link" href="/how-it-works">See How It Works →</Link>
       </div>
     </div>
@@ -138,7 +138,7 @@ export default function Services(){return <main><PageHero eyebrow="Services" tit
 
     <div className="button-row" style={{marginTop:"32px"}}>
       <Link className="button" href="/free-trial">
-        Start 15-Day Free Trial
+        Start Your 2-Month Free Trial
       </Link>
     </div>
   </div>
@@ -157,7 +157,7 @@ export default function Services(){return <main><PageHero eyebrow="Services" tit
 <h3>Post-Chat Customer Satisfaction Surveys</h3>
 <p>After an agent completes a live chat conversation, visitors can rate their experience from 1 to 5 stars, indicate whether their issue was resolved, and leave a written comment.</p>
 <CheckList items={["Collect customer feedback after completed chats","Monitor average satisfaction ratings","Review resolution rates and five-star surveys","Read visitor comments and identify the handling agent","Improve customer service using real feedback"]}/>
-<Link className="text-link" href="/free-trial">Start your 15-day free trial →</Link>
+<Link className="text-link" href="/free-trial">Start Your 2-Month Free Trial →</Link>
 </div>
 </div>
 <div className="control-panel" style={{marginTop:"32px",padding:"24px"}}>
@@ -181,8 +181,8 @@ export default function Services(){return <main><PageHero eyebrow="Services" tit
       <Link className="button" href="/live-chat/human-ai">
         Explore AI &amp; Human Live Chat
       </Link>
-      <Link className="text-link" href="/free-trial?plan=free">
-        Apply for 6 Months Free
+      <Link className="text-link" href="/free-trial">
+        Start Your 2-Month Free Trial
       </Link>
     </div>
   </div>

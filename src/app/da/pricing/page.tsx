@@ -1,4 +1,5 @@
-﻿import Link from "next/link";
+﻿
+import Link from "next/link";
 import { CheckList, PageHero } from "@/components/page-shell";
 import type { Metadata } from "next";
 
@@ -7,22 +8,6 @@ export const metadata: Metadata = {
 };
 
 const plans = [
-  {
-    name: "Gratis",
-    price: "$0",
-    unit: "pr. måned i 6 måneder",
-    text: "Perfekt til små virksomheder, der vil i gang med livechat. Ansøgningen gennemgås og godkendes af BSC Admin før aktivering.",
-    items: [
-      "25 automatiske AI-svar pr. måned",
-      "Ubegrænsede chats med medarbejdere – også når AI-grænsen er nået",
-      "1 brugerplads",
-      "Livechat-widget til hjemmesiden",
-      "Beskeder fra besøgende i realtid",
-      "Grundlæggende chathistorik",
-      "Livechat-widget med jeres virksomhedsnavn","Ingen bindingsperiode",
-      "Ingen automatisk overgang til en betalingsplan efter 6 måneder",
-    ],
-  },
   {
     name: "Selvbetjening med mennesker + AI",
     price: "$20",
@@ -35,8 +20,9 @@ const plans = [
       "Tidsbestilling via virksomhedens egne chatmedarbejdere",
       "Administration af aftaler og tidsbestilling",
       "Adgang til samtaler og leads",
-      "15-dages gratis prøveperiode",
-      "Livechat-widget med jeres virksomhedsnavn","Ingen bindingsperiode",
+      "2 måneders gratis prøveperiode",
+      "Livechat-widget med jeres virksomhedsnavn",
+      "Ingen bindingsperiode",
     ],
   },
   {
@@ -49,8 +35,9 @@ const plans = [
       "Intet månedligt abonnement",
       "Aftalte kvalifikationskriterier",
       "Menneskelig chatdækning",
-      "15-dages gratis prøveperiode",
-      "Livechat-widget med jeres virksomhedsnavn","Ingen bindingsperiode",
+      "Mulighed for 2 måneders prøveperiode",
+      "Livechat-widget med jeres virksomhedsnavn",
+      "Ingen bindingsperiode",
     ],
   },
   {
@@ -64,7 +51,9 @@ const plans = [
       "Indsamling af kundeoplysninger og leads",
       "Overblik over aftaler og gennemsigtig fakturering",
       "Intet månedligt abonnement",
-      "Livechat-widget med jeres virksomhedsnavn","Ingen bindingsperiode",
+      "Mulighed for 2 måneders prøveperiode",
+      "Livechat-widget med jeres virksomhedsnavn",
+      "Ingen bindingsperiode",
     ],
   },
   {
@@ -79,8 +68,9 @@ const plans = [
       "Tidsbestilling via BSCs chatmedarbejdere",
       "Fleksibel dækning",
       "Tydelig aktivitetsoversigt",
-      "15-dages gratis prøveperiode",
-      "Livechat-widget med jeres virksomhedsnavn","Ingen bindingsperiode",
+      "Mulighed for 2 måneders prøveperiode",
+      "Livechat-widget med jeres virksomhedsnavn",
+      "Ingen bindingsperiode",
     ],
   },
 ];
@@ -91,10 +81,24 @@ export default function Pricing() {
       <PageHero
         eyebrow="Enkle priser"
         title="Start med den model, der passer til jeres virksomhed."
-        text="Vælg 6 måneders gratis livechat eller en af vores betalingsmodeller med 15-dages gratis prøveperiode."
+        text="Udforsk vores fleksible betalingsmodeller, og oplev, hvordan BSC Live Chat kan hjælpe jeres virksomhed."
       />
 
       <section className="section">
+        <div className="container" style={{ marginBottom: "32px" }}>
+          <h2>2 måneder gratis – tid til at opleve reelle resultater.</h2>
+
+          <p>
+            Vi mener, at virksomheder har brug for tid til at
+            opleve fordelene ved livechat med medarbejdere og AI.
+            Vores prøveperiode på 2 måneder giver jer mulighed
+            for at engagere besøgende på hjemmesiden, skabe
+            flere kundehenvendelser, automatisere tidsbestilling
+            og vurdere resultaterne, før I beslutter jer for at
+            fortsætte. Prøveperioden inkluderer 30 automatiske AI-svar pr. måned, ubegrænset livechat med medarbejdere på relevante planer og én agentplads.
+          </p>
+        </div>
+
         <div className="container price-grid">
           {plans.map((p, i) => (
             <article
@@ -108,8 +112,10 @@ export default function Pricing() {
 
               <CheckList items={p.items} />
 
-              <Link className="button" href={i === 0 ? "/da/free-trial?plan=free" : "/da/free-trial"}>
-                {i === 0 ? "Ansøg om gratis abonnement" : "Start gratis prøveperiode"}
+              <Link className="button" href="/da/free-trial">
+                {i === 0
+                  ? "Start 2 måneders gratis prøveperiode"
+                  : "Anmod om 2 måneders prøveperiode"}
               </Link>
             </article>
           ))}
@@ -117,9 +123,12 @@ export default function Pricing() {
 
         <p className="pricing-note">
           Alle priser er angivet i USD, medmindre andet er aftalt.
-          Gratis-planen omfatter 25 automatiske AI-svar pr. måned; derefter fortsætter chats med medarbejdere uden begrænsning. Gratis-planen kræver godkendelse fra BSC Admin. Grænser for AI-brug og servicedækning bekræftes under kontoopsætningen.
+          Vilkår for prøveperioden, grænser for AI-brug,
+          brugsbaserede omkostninger og servicedækning
+          bekræftes under kontoopsætningen.
         </p>
       </section>
     </main>
   );
 }
+

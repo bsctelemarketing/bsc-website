@@ -15,15 +15,15 @@ const faqs = [
   },
   {
     question: "Do you offer a free trial?",
-    answer: "Yes. BSC Live Chat offers a 15-day free trial so businesses can explore the service."
+    answer: "Yes. BSC Live Chat offers a 2-month free trial to give businesses time to experience human live chat, AI assistance and automated appointment booking before deciding to continue."
   },
   {
-    question: "What is included in the 6-Month Free Plan?",
-    answer: "The Free Plan includes 25 automatic AI responses per month, unlimited human chats, one agent seat, and a website chat widget. Activation requires BSC approval."
+    question: "What is included in the 2-month free trial?",
+    answer: "The 2-month free trial includes 30 automatic AI responses per month, unlimited human live chats on eligible plans, one agent seat and access to features based on your selected plan. Trial conditions are confirmed before activation."
   },
   {
-    question: "What happens after I use my 25 free AI responses?",
-    answer: "Automatic AI responses stop until the monthly allowance resets. Human live chats remain available without a monthly chat limit."
+    question: "What happens after I use my 30 free AI responses?",
+    answer: "Automatic AI responses stop until the monthly allowance resets. Human live chat remains available on plans that include human chat access."
   },
   {
     question: "Can I purchase additional AI response credits?",
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     question: "How can I get started?",
-    answer: "Visit our Free Trial page to request a trial or apply for the 6-Month Free Plan."
+    answer: "Visit our Free Trial page to request your 2-month free trial."
   }
 ];
 
@@ -90,4 +90,11 @@ export default function FAQPage() {
     </main>
   );
 }
+
+
+
+
+
+
+
 

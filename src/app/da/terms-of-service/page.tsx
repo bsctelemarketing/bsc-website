@@ -46,7 +46,7 @@ export default function DanishTermsOfService() {
             <h2>3. Gratis prøveperiode</h2>
             <p>
               Nye kunder, der opfylder betingelserne, kan få en gratis
-              prøveperiode på 15 dage. Prøveperioden giver kunder
+              prøveperiode på 2 måneder. Prøveperioden giver kunder
               mulighed for at afprøve de tilgængelige funktioner,
               før de beslutter, om de vil tegne et abonnement.
               Betingelserne for prøveperioden og de tilgængelige
@@ -199,3 +199,4 @@ export default function DanishTermsOfService() {
     </main>
   );
 }
+

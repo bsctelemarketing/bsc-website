@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, CheckList } from "@/components/page-shell";
 
 export const metadata: Metadata = {
   title: "Human + AI Live Chat Software for Online Businesses",
   description:
-    "Engage website visitors, answer customer questions, capture leads and book appointments with BSC Human + AI Live Chat. Apply for 6 months free.",
+    "Engage website visitors, answer customer questions, capture leads and book appointments with BSC Human + AI Live Chat. Start your 2-month free trial.",
   alternates: {
     canonical: "https://www.bsctelemarketing.com/live-chat/online-businesses",
   },
@@ -65,8 +65,8 @@ export default function OnlineBusinessesLiveChatPage() {
             ]}/>
 
             <div className="button-row">
-              <Link className="button" href="/free-trial?plan=free">
-                Apply for 6 Months Free
+              <Link className="button" href="/free-trial">
+                Start Your 2-Month Free Trial
               </Link>
 
               <Link className="text-link" href="/pricing">
@@ -450,14 +450,14 @@ export default function OnlineBusinessesLiveChatPage() {
       <section className="section section-soft">
         <div className="container split">
           <div>
-            <span className="eyebrow">6 Months Free</span>
+            <span className="eyebrow">2 Months Free - Real Time to See Real Results</span>
             <h2>Start using Human + AI Live Chat for your business.</h2>
 
             <p>
               Whether you operate a small online business,
               sell products internationally or provide
               professional services, you can apply
-              for our six-month free live chat plan.
+              for our two-month free live chat plan.
             </p>
 
             <p>
@@ -466,8 +466,8 @@ export default function OnlineBusinessesLiveChatPage() {
             </p>
 
             <div className="button-row">
-              <Link className="button" href="/free-trial?plan=free">
-                Apply for 6 Months Free
+              <Link className="button" href="/free-trial">
+                Start Your 2-Month Free Trial
               </Link>
 
               <Link className="text-link" href="/pricing">
@@ -477,12 +477,12 @@ export default function OnlineBusinessesLiveChatPage() {
           </div>
 
           <div className="control-panel">
-            <h3>What is included in the Free Plan?</h3>
+            <h3>What is included in the 2-month free trial?</h3>
 
             <CheckList items={[
-              "$0 per month for 6 months",
-              "25 automatic AI responses per month",
-              "Unlimited human live chats",
+              "$0 monthly subscription fee for 2 months",
+              "30 automatic AI responses per month",
+              "Unlimited human live chats on eligible plans",
               "1 agent seat",
               "Website live chat widget",
               "No fixed contract",
@@ -493,8 +493,7 @@ export default function OnlineBusinessesLiveChatPage() {
             <p>
               Once your monthly AI allowance is used,
               automatic AI responses stop until the
-              allowance resets. Unlimited human live
-              chats remain available.
+              allowance resets. Unlimited human live chats remain available on eligible plans.
             </p>
           </div>
         </div>
@@ -566,7 +565,7 @@ export default function OnlineBusinessesLiveChatPage() {
             </article>
 
             <article className="info-card">
-              <h3>What happens after the six-month free plan?</h3>
+              <h3>What happens after the 2-month free trial?</h3>
               <p>
                 You can decide whether to continue
                 with an available paid plan.
@@ -579,14 +578,14 @@ export default function OnlineBusinessesLiveChatPage() {
               <h3>How can I apply for free live chat?</h3>
               <p>
                 Submit your business and website information
-                through our Free Plan application form.
+                through our free trial application form.
                 Activation is subject to BSC approval.
               </p>
             </article>
           </div>
 
           <div className="button-row" style={{marginTop:"32px"}}>
-            <Link className="button" href="/free-trial?plan=free">
+            <Link className="button" href="/free-trial">
               Apply for Free Live Chat
             </Link>
 
@@ -603,3 +602,15 @@ export default function OnlineBusinessesLiveChatPage() {
     </main>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+

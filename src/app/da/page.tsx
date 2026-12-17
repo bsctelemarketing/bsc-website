@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { Cta, CheckList } from "@/components/page-shell";
 
 const services = [
@@ -33,7 +33,7 @@ export default function DanishHome() {
         <div className="container hero-grid">
           <div className="hero-copy">
             <span className="eyebrow light">
-              Menneskelig service. AI-hastighed. Én platform.
+              2 måneder gratis – tid til at opleve reelle resultater.
             </span>
 
             <h1>
@@ -45,12 +45,12 @@ export default function DanishHome() {
               BSC Live Chat hjælper din virksomhed med at besvare
               besøgendes spørgsmål, indsamle kvalificerede leads og
               være tilgængelig døgnet rundt – med jeres eget team,
-              vores uddannede agenter eller AI-assistance.
+              vores uddannede agenter eller AI-assistance. Oplev, hvordan livechat med mennesker, AI-assistance og automatisk tidsbestilling kan hjælpe jer med at skabe flere forretningsmuligheder, før I beslutter jer for at fortsætte. Prøveperioden inkluderer 30 automatiske AI-svar pr. måned, ubegrænset livechat med medarbejdere på relevante planer og én agentplads. 
             </p>
 
             <div className="button-row">
               <Link className="button" href="/da/free-trial">
-                Start 15 dages gratis prøveperiode
+                Prøv gratis i 2 måneder
               </Link>
 
               <Link
@@ -205,7 +205,7 @@ export default function DanishHome() {
             />
 
             <Link className="text-link" href="/da/free-trial">
-              Start jeres 15 dages gratis prøveperiode →
+              Prøv gratis i 2 måneder →
             </Link>
           </div>
         </div>
@@ -257,7 +257,7 @@ export default function DanishHome() {
             <h3>Ideelt til virksomheder, der arbejder med tidsbestilling</h3>
             <p>VVS- og ventilationsfirmaer, tandklinikker, skønhedssaloner, rengøringsfirmaer, ejendomsmæglere, autoværksteder og konsulenter kan gøre det lettere for kunderne at bestille tid.</p>
             <div className="button-row">
-              <Link className="button" href="/da/free-trial">Prøv gratis i 15 dage</Link>
+              <Link className="button" href="/da/free-trial">Prøv gratis i 2 måneder</Link>
               <Link className="text-link" href="/da/services">Læs mere →</Link>
             </div>
           </div>
@@ -276,7 +276,7 @@ export default function DanishHome() {
 <h3>Kundetilfredshedsundersøgelser efter chatten</h3>
 <p>Når en agent afslutter en chatsamtale, kan den besøgende bedømme oplevelsen med 1 til 5 stjerner, angive om problemet blev løst og skrive en kommentar.</p>
 <CheckList items={["Indsaml feedback efter afsluttede chatsamtaler","Følg den gennemsnitlige kundebedømmelse","Se løsningsprocent og antal femstjernede bedømmelser","Læs kommentarer og se hvilken agent der håndterede samtalen","Brug kundernes feedback til at forbedre servicen"]}/>
-<Link className="text-link" href="/da/free-trial">Start din gratis prøveperiode på 15 dage →</Link>
+<Link className="text-link" href="/da/free-trial">Prøv gratis i 2 måneder →</Link>
 </div>
 </div>
 <div className="control-panel" style={{marginTop:"32px",padding:"24px"}}>
@@ -433,7 +433,7 @@ export default function DanishHome() {
 
     <div className="button-row" style={{marginTop:"32px"}}>
       <Link className="button" href="/da/free-trial">
-        Prøv gratis i 15 dage
+        Prøv gratis i 2 måneder
       </Link>
     </div>
   </div>

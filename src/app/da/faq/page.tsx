@@ -15,15 +15,15 @@ const faqs = [
   },
   {
     question: "Tilbyder I en gratis prøveperiode?",
-    answer: "Ja. BSC Live Chat tilbyder en gratis prøveperiode på 15 dage."
+    answer: "Ja. BSC Live Chat tilbyder 2 måneders gratis prøveperiode, så I kan opleve fordelene ved menneskelig livechat, AI-assistance og automatisk tidsbestilling, før I beslutter jer for at fortsætte."
   },
   {
-    question: "Hvad indeholder den gratis 6-måneders plan?",
-    answer: "Planen indeholder 25 automatiske AI-svar om måneden, ubegrænsede menneskelige chats, én agentplads og en chat-widget til hjemmesiden. Aktivering kræver godkendelse fra BSC."
+    question: "Hvad indeholder den gratis prøveperiode på 2 måneder?",
+    answer: "Den gratis prøveperiode inkluderer 30 automatiske AI-svar pr. måned, ubegrænset livechat med medarbejdere på relevante planer, én agentplads og adgang til funktioner i den valgte plan. Vilkårene bekræftes før aktivering."
   },
   {
-    question: "Hvad sker der, når de 25 gratis AI-svar er brugt?",
-    answer: "Automatiske AI-svar stopper, indtil den månedlige kvote nulstilles. Menneskelig livechat kan fortsat bruges uden en månedlig chatgrænse."
+    question: "Hvad sker der, når de 30 gratis AI-svar er brugt?",
+    answer: "Automatiske AI-svar stopper, indtil den månedlige kvote nulstilles. Menneskelig livechat kan fortsat bruges på planer, der inkluderer adgang til menneskelig chat."
   },
   {
     question: "Kan jeg købe ekstra AI-svarkreditter?",
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     question: "Hvordan kommer jeg i gang?",
-    answer: "Besøg siden med gratis prøveperiode for at anmode om en prøveperiode eller ansøge om den gratis 6-måneders plan."
+    answer: "Besøg siden med gratis prøveperiode for at anmode om 2 måneders gratis prøveperiode."
   }
 ];
 
@@ -90,4 +90,11 @@ export default function DanishFAQPage() {
     </main>
   );
 }
+
+
+
+
+
+
+
 

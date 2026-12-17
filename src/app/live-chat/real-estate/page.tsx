@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, CheckList } from "@/components/page-shell";
 
 export const metadata: Metadata = {
   title: "Live Chat & AI Appointment Booking for Real Estate",
   description:
-    "Capture buyer, seller and renter inquiries and schedule property viewings with BSC Human + AI Live Chat for real estate. Apply for 6 months free.",
+    "Capture buyer, seller and renter inquiries and schedule property viewings with BSC Human + AI Live Chat for real estate. Start your 2-month free trial.",
   alternates: {
     canonical: "https://www.bsctelemarketing.com/live-chat/real-estate",
   },
@@ -65,8 +65,8 @@ export default function RealEstateLiveChatPage() {
             ]}/>
 
             <div className="button-row">
-              <Link className="button" href="/free-trial?plan=free">
-                Apply for 6 Months Free
+              <Link className="button" href="/free-trial">
+                Start Your 2-Month Free Trial
               </Link>
 
               <Link className="text-link" href="/pricing">
@@ -399,18 +399,18 @@ export default function RealEstateLiveChatPage() {
       <section className="section">
         <div className="container split">
           <div>
-            <span className="eyebrow">6 Months Free</span>
+            <span className="eyebrow">2 Months Free - Real Time to See Real Results</span>
             <h2>Try BSC Live Chat for your real estate business.</h2>
 
             <p>
               Eligible real estate businesses can apply
-              for six months of free live chat without
+              for two months of free live chat without
               committing to a paid monthly subscription.
             </p>
 
             <div className="button-row">
-              <Link className="button" href="/free-trial?plan=free">
-                Apply for 6 Months Free
+              <Link className="button" href="/free-trial">
+                Start Your 2-Month Free Trial
               </Link>
 
               <Link className="text-link" href="/pricing">
@@ -420,12 +420,12 @@ export default function RealEstateLiveChatPage() {
           </div>
 
           <div className="control-panel">
-            <h3>What is included in the Free Plan?</h3>
+            <h3>What is included in the 2-month free trial?</h3>
 
             <CheckList items={[
-              "$0 per month for 6 months",
-              "25 automatic AI responses per month",
-              "Unlimited human live chats",
+              "$0 monthly subscription fee for 2 months",
+              "30 automatic AI responses per month",
+              "Unlimited human live chats on eligible plans",
               "1 agent seat",
               "Website live chat widget",
               "No fixed contract",
@@ -436,8 +436,7 @@ export default function RealEstateLiveChatPage() {
             <p>
               When your monthly AI allowance is used,
               automatic AI responses stop until the
-              allowance resets. Human live chats
-              remain unlimited.
+              allowance resets. Human live chats remain unlimited on eligible plans.
             </p>
 
             <p>
@@ -523,14 +522,14 @@ export default function RealEstateLiveChatPage() {
               <h3>Is there a free live chat plan for real estate?</h3>
               <p>
                 Yes. Eligible real estate businesses can
-                apply for six months of free live chat,
+                apply for two months of free live chat,
                 subject to BSC approval and plan conditions.
               </p>
             </article>
           </div>
 
           <div className="button-row" style={{marginTop:"32px"}}>
-            <Link className="button" href="/free-trial?plan=free">
+            <Link className="button" href="/free-trial">
               Apply for Free Live Chat
             </Link>
 
@@ -547,3 +546,15 @@ export default function RealEstateLiveChatPage() {
     </main>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+

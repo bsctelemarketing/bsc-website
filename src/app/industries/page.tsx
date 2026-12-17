@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import {Cta,PageHero} from "@/components/page-shell";
 import type {Metadata} from "next";
 
@@ -168,8 +168,8 @@ export default function Industries(){return <main><PageHero eyebrow="Industries"
   </div>
 
   <div className="button-row" style={{marginTop:"32px"}}>
-    <Link className="button" href="/free-trial?plan=free">
-      Apply for 6 Months Free
+    <Link className="button" href="/free-trial">
+      Apply for 2 Months Free
     </Link>
 
     <Link className="text-link" href="/pricing">
@@ -177,4 +177,6 @@ export default function Industries(){return <main><PageHero eyebrow="Industries"
     </Link>
   </div>
 </div>
-<div className="container content-grid">{industries.map(([title,description],index)=><article className="info-card industry" key={title}><span>{String(index+1).padStart(2,"0")}</span><h3>{title}</h3><p>{description}</p></article>)}</div><div className="container industries-note"><h2>Don’t see your industry?</h2><p>BSC Live Chat can be configured for many other service-based businesses. Contact Business Solution Center to discuss your website, customers and lead requirements.</p></div></section><Cta title="Let’s build the right chat experience for your industry." text="Start your 15-day free trial and tell us what your business needs."/></main>}
+<div className="container content-grid">{industries.map(([title,description],index)=><article className="info-card industry" key={title}><span>{String(index+1).padStart(2,"0")}</span><h3>{title}</h3><p>{description}</p></article>)}</div><div className="container industries-note"><h2>Don’t see your industry?</h2><p>BSC Live Chat can be configured for many other service-based businesses. Contact Business Solution Center to discuss your website, customers and lead requirements.</p></div></section><Cta title="Let’s build the right chat experience for your industry." text="Start your 2-month free trial and tell us what your business needs."/></main>}
+
+

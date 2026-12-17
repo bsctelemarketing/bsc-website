@@ -1,3 +1,4 @@
+
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -23,7 +24,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/industries",
     "/how-it-works",
     "/free-trial",
-    "/free-trial?plan=free",
     "/contact",
     "/partners",
     "/faq",
@@ -36,7 +36,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/da/industries",
     "/da/how-it-works",
     "/da/free-trial",
-    "/da/free-trial?plan=free",
     "/da/contact",
     "/da/partners",
     "/da/faq",

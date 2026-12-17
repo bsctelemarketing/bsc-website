@@ -1,31 +1,79 @@
+﻿
 import { CheckList, PageHero } from "@/components/page-shell";
 import { InquiryForm } from "@/components/inquiry-form";
+import { permanentRedirect } from "next/navigation";
 import type { Metadata } from "next";
-export async function generateMetadata({
+
+export const metadata: Metadata = {
+  title: "2-Month Free Live Chat Trial | Human + AI",
+  description:
+    "Try BSC Human + AI Live Chat for 2 months. Experience human live chat, automatic AI responses, lead capture and automated appointment booking.",
+  alternates: {
+    canonical: "https://www.bsctelemarketing.com/free-trial",
+  },
+};
+
+export default async function Trial({
   searchParams,
 }: {
   searchParams: Promise<{ plan?: string }>;
-}): Promise<Metadata> {
-  const isFree = (await searchParams).plan === "free";
+}) {
+  const params = await searchParams;
 
-  return {
-    title: isFree
-      ? "6 Months Free Human + AI Live Chat"
-      : "15-Day Free Live Chat Trial",
-    description: isFree
-      ? "Apply for 6 months of free BSC Live Chat with 25 automatic AI responses per month, unlimited human chats and one agent seat. No automatic paid conversion."
-      : "Try BSC Human + AI Live Chat for 15 days. Discover human live chat, automatic AI responses, lead capture and appointment booking.",
-    alternates: {
-      canonical: isFree
-        ? "https://www.bsctelemarketing.com/free-trial?plan=free"
-        : "https://www.bsctelemarketing.com/free-trial",
-    },
-  };
+  if (params.plan === "free") {
+    permanentRedirect("/free-trial");
+  }
+
+  return (
+    <main>
+      <PageHero
+        eyebrow="2-Month Free Trial"
+        title="2 Months Free — Real Time to See Real Results."
+        text="Experience how human live chat, AI assistance and automated appointment booking can help your business capture more opportunities before deciding to continue with your chosen plan. The trial includes 30 automatic AI responses per month, unlimited human live chats on eligible plans and one agent seat."
+      />
+
+      <section className="section">
+        <div className="container form-wrap">
+          <div>
+            <span className="eyebrow">Why two months?</span>
+
+            <h2>Enough time to experience the benefits.</h2>
+
+            <p>
+              We believe businesses need more than a few days
+              to evaluate the benefits of live chat. Our
+              2-month trial gives you time to engage website
+              visitors, capture customer inquiries and see
+              how BSC Live Chat fits into your daily operations.
+            </p>
+
+            <span className="eyebrow">What happens next</span>
+
+            <h2>A simple, guided start.</h2>
+
+            <CheckList
+              items={[
+                "Choose your preferred BSC Live Chat plan",
+                "We review your business and confirm your trial conditions",
+                "You receive the information needed to create your account",
+                "We help prepare your chat setup and website widget",
+                "Your 2-month trial begins when your service is activated",
+                "Evaluate the results before deciding to continue",
+              ]}
+            />
+
+            <p className="muted">
+              No credit card is required to apply.
+              Trial conditions, AI usage limits, usage-based
+              charges and service coverage are confirmed
+              during account setup.
+            </p>
+          </div>
+
+          <InquiryForm kind="trial" />
+        </div>
+      </section>
+    </main>
+  );
 }
-export default async function Trial({ searchParams }: { searchParams: Promise<{ plan?: string }> }) {
-  const isFree = (await searchParams).plan === "free";
-  return <main>
-    <PageHero eyebrow={isFree ? "6-Month Free Plan" : "15-day free trial"} title={isFree ? "Apply for 6 months of free live chat." : "See what better website conversations can do."} text={isFree ? "Get 25 automatic AI responses per month, unlimited human chats and one agent seat. Every application is reviewed by BSC Admin before activation." : "The free trial is available for all BSC Live Chat paid plans. Complete the form and we’ll help create the right account for your business."}/>
-    <section className="section"><div className="container form-wrap"><div><span className="eyebrow">What happens next</span><h2>A simple, guided start.</h2><CheckList items={isFree ? ["Submit your Free Plan application", "BSC Admin reviews your business and approves or declines the request", "If approved, we help set up your account and website widget", "Your 6-month Free Plan starts when your service is activated; no automatic paid conversion"] : ["We review your business and preferred plan", "You receive the information needed to create your account", "We help prepare your chat setup and website widget", "Your 15-day trial begins when your service is activated"]}/><p className="muted">No credit card is required to apply.</p></div><InquiryForm kind={isFree ? "free" : "trial"}/></div></section>
-  </main>;
-}
+

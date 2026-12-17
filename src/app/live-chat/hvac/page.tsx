@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, CheckList } from "@/components/page-shell";
 
 export const metadata: Metadata = {
   title: "Live Chat & AI Appointment Booking for HVAC Companies",
   description:
-    "Help your HVAC business capture service inquiries, answer customer questions and book appointments with BSC Human + AI Live Chat. Apply for 6 months free.",
+    "Help your HVAC business capture service inquiries, answer customer questions and book appointments with BSC Human + AI Live Chat. Start your 2-month free trial.",
   alternates: {
     canonical: "https://www.bsctelemarketing.com/live-chat/hvac",
   },
@@ -141,10 +141,10 @@ export default function HVACLiveChatPage() {
           </div>
 
           <div className="control-panel">
-            <h3>Start with 6 months of free live chat</h3>
+            <h3>Start with 2 months of free live chat</h3>
             <CheckList items={[
-              "25 automatic AI responses per month",
-              "Unlimited human live chats",
+              "30 automatic AI responses per month",
+              "Unlimited human live chats on eligible plans",
               "1 agent seat",
               "No fixed contract",
               "No automatic conversion to a paid plan",
@@ -157,8 +157,8 @@ export default function HVACLiveChatPage() {
             </p>
 
             <div className="button-row">
-              <Link className="button" href="/free-trial?plan=free">
-                Apply for 6 Months Free
+              <Link className="button" href="/free-trial">
+                Start Your 2-Month Free Trial
               </Link>
               <Link className="text-link" href="/pricing">
                 Explore Pricing
@@ -192,12 +192,12 @@ export default function HVACLiveChatPage() {
 
             <article className="info-card">
               <h3>Does BSC offer a free live chat plan?</h3>
-              <p>Yes. Eligible businesses can apply for six months of free live chat, subject to BSC approval and plan conditions.</p>
+              <p>Yes. Eligible businesses can apply for two months of free live chat, subject to BSC approval and plan conditions.</p>
             </article>
           </div>
 
           <div className="button-row" style={{marginTop:"32px"}}>
-            <Link className="button" href="/free-trial?plan=free">
+            <Link className="button" href="/free-trial">
               Apply for Free Live Chat
             </Link>
             <Link className="text-link" href="/industries">
@@ -209,3 +209,15 @@ export default function HVACLiveChatPage() {
     </main>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+

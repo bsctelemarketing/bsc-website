@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, CheckList } from "@/components/page-shell";
 
 export const metadata: Metadata = {
   title: "Live Chat & AI Appointment Booking for Law Firms",
   description:
-    "Help your law firm capture prospective client inquiries and schedule consultations with BSC Human + AI Live Chat. Apply for 6 months free.",
+    "Help your law firm capture prospective client inquiries and schedule consultations with BSC Human + AI Live Chat. Start your 2-month free trial.",
   alternates: {
     canonical: "https://www.bsctelemarketing.com/live-chat/law-firms",
   },
@@ -243,19 +243,19 @@ export default function LawFirmsLiveChatPage() {
       <section className="section">
         <div className="container split">
           <div>
-            <span className="eyebrow">6 Months Free</span>
+            <span className="eyebrow">2 Months Free - Real Time to See Real Results</span>
             <h2>Try BSC Live Chat for your law firm.</h2>
 
             <p>
               Start engaging prospective clients through your
               website without committing to a monthly subscription.
-              Eligible law firms can apply for our six-month
+              Eligible law firms can apply for our two-month
               free live chat plan.
             </p>
 
             <div className="button-row">
-              <Link className="button" href="/free-trial?plan=free">
-                Apply for 6 Months Free
+              <Link className="button" href="/free-trial">
+                Start Your 2-Month Free Trial
               </Link>
 
               <Link className="text-link" href="/pricing">
@@ -265,12 +265,12 @@ export default function LawFirmsLiveChatPage() {
           </div>
 
           <div className="control-panel">
-            <h3>What is included in the Free Plan?</h3>
+            <h3>What is included in the 2-month free trial?</h3>
 
             <CheckList items={[
-              "$0 per month for 6 months",
-              "25 automatic AI responses per month",
-              "Unlimited human live chats",
+              "$0 monthly subscription fee for 2 months",
+              "30 automatic AI responses per month",
+              "Unlimited human live chats on eligible plans",
               "1 agent seat",
               "No fixed contract",
               "No automatic conversion to a paid plan",
@@ -348,7 +348,7 @@ export default function LawFirmsLiveChatPage() {
           </div>
 
           <div className="button-row" style={{marginTop:"32px"}}>
-            <Link className="button" href="/free-trial?plan=free">
+            <Link className="button" href="/free-trial">
               Apply for Free Live Chat
             </Link>
 
@@ -361,3 +361,15 @@ export default function LawFirmsLiveChatPage() {
     </main>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+

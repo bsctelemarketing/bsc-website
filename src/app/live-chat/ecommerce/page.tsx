@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, CheckList } from "@/components/page-shell";
 
 export const metadata: Metadata = {
   title: "Live Chat & AI Chatbot for E-commerce Stores",
   description:
-    "Help online shoppers, capture sales inquiries and provide multilingual customer support with BSC Human + AI Live Chat for e-commerce. Apply for 6 months free.",
+    "Help online shoppers, capture sales inquiries and provide multilingual customer support with BSC Human + AI Live Chat for e-commerce. Start your 2-month free trial.",
   alternates: {
     canonical: "https://www.bsctelemarketing.com/live-chat/ecommerce",
   },
@@ -389,7 +389,7 @@ export default function EcommerceLiveChatPage() {
       <section className="section">
         <div className="container split">
           <div>
-            <span className="eyebrow">6 Months Free</span>
+            <span className="eyebrow">2 Months Free - Real Time to See Real Results</span>
             <h2>Try Human + AI Live Chat for your online store.</h2>
 
             <p>
@@ -399,12 +399,12 @@ export default function EcommerceLiveChatPage() {
 
             <p>
               Eligible e-commerce businesses can apply
-              for six months of free live chat.
+              for two months of free live chat.
             </p>
 
             <div className="button-row">
-              <Link className="button" href="/free-trial?plan=free">
-                Apply for 6 Months Free
+              <Link className="button" href="/free-trial">
+                Start Your 2-Month Free Trial
               </Link>
 
               <Link className="text-link" href="/pricing">
@@ -414,12 +414,12 @@ export default function EcommerceLiveChatPage() {
           </div>
 
           <div className="control-panel">
-            <h3>What is included in the Free Plan?</h3>
+            <h3>What is included in the 2-month free trial?</h3>
 
             <CheckList items={[
-              "$0 per month for 6 months",
-              "25 automatic AI responses per month",
-              "Unlimited human live chats",
+              "$0 monthly subscription fee for 2 months",
+              "30 automatic AI responses per month",
+              "Unlimited human live chats on eligible plans",
               "1 agent seat",
               "Website live chat widget",
               "No fixed contract",
@@ -430,8 +430,7 @@ export default function EcommerceLiveChatPage() {
             <p>
               When your monthly AI allowance is used,
               automatic AI responses stop until the
-              allowance resets. Human live chats
-              remain unlimited.
+              allowance resets. Human live chats remain unlimited on eligible plans.
             </p>
           </div>
         </div>
@@ -514,14 +513,14 @@ export default function EcommerceLiveChatPage() {
               <h3>Is there a free live chat plan for online stores?</h3>
               <p>
                 Yes. Eligible online stores can apply
-                for six months of free live chat,
+                for two months of free live chat,
                 subject to BSC approval and plan conditions.
               </p>
             </article>
           </div>
 
           <div className="button-row" style={{marginTop:"32px"}}>
-            <Link className="button" href="/free-trial?plan=free">
+            <Link className="button" href="/free-trial">
               Apply for Free Live Chat
             </Link>
 
@@ -534,3 +533,15 @@ export default function EcommerceLiveChatPage() {
     </main>
   );
 }
+
+
+
+
+
+
+
+
+
+
+
+

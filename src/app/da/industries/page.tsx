@@ -1,4 +1,4 @@
-import { Cta, PageHero } from "@/components/page-shell";
+﻿import { Cta, PageHero } from "@/components/page-shell";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -97,7 +97,7 @@ export default function Industries() {
       <Cta
         lang="da"
         title="Lad os skabe den rette chatoplevelse til jeres branche."
-        text="Start jeres 15-dages gratis prøveperiode, og fortæl os, hvad jeres virksomhed har brug for."
+        text="Start jeres gratis prøveperiode på 2 måneder, og fortæl os, hvad jeres virksomhed har brug for."
       />
     </main>
   );
