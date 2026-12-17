@@ -122,3 +122,6 @@ img[src="/images/appointments/Appointment1.png"] {
 }
 /* Homepage headline refinement */
 .hero .hero-copy h1{font-size:clamp(28px,3.3vw,42px);line-height:1.18;letter-spacing:-.035em;text-wrap:balance}.hero .hero-copy h1 em{display:block;margin-top:6px}@media(max-width:600px){.hero .hero-copy h1{font-size:30px;line-height:1.2}}
+
+/* Pricing card typography */
+.price-card>h3{font-size:20px;font-weight:600;line-height:1.35;margin:0 0 16px;min-height:54px}.price-card>.price{font-size:38px;font-weight:700;line-height:1.2}.price-card>small{font-size:14px}@media(max-width:600px){.price-card>h3{min-height:0}.price-card>.price{font-size:34px}}
