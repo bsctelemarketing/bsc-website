@@ -1,4 +1,4 @@
-
+﻿
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/about",
     "/services",
-    "/live-chat/human-ai",
+    "/live-chat/human-ai", "/live-chat/free-live-chat",
     "/live-chat/hvac",
     "/live-chat/plumbers",
     "/live-chat/law-firms",
@@ -47,3 +47,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${route}`,
   }));
 }
+

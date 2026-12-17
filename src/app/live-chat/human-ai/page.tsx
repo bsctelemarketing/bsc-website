@@ -165,7 +165,7 @@ export default function HumanAiLiveChat() {
               <Link className="button" href="/free-trial">
                 Start Your 2-Month Free Trial
               </Link>
-              <Link className="text-link" href="/contact">
+              <Link className="text-link" href="/live-chat/free-live-chat">Explore Free Live Chat</Link><Link className="text-link" href="/contact">
                 Contact Our Team
               </Link>
             </div>
@@ -187,6 +187,7 @@ export default function HumanAiLiveChat() {
     </main>
   );
 }
+
 
 
 
