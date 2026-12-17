@@ -5,7 +5,7 @@ const services = [
   [
     "01",
     "Livechat med mennesker",
-    "Giv besøgende på din hjemmeside hjælpsom support i realtid fra dit eget team eller BSC's uddannede chatagenter.",
+    "Kommuniker med besøgende på din hjemmeside i realtid, besvar deres spørgsmål, og gør samtaler til nye forretningsmuligheder.",
   ],
   [
     "02",
@@ -438,6 +438,7 @@ export default function DanishHome() {
     </main>
   );
 }
+
 
 
 
