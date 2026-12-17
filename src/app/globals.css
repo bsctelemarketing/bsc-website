@@ -120,3 +120,5 @@ img[src="/images/appointments/Appointment1.png"] {
     grid-template-columns:1fr;
   }
 }
+/* Homepage headline refinement */
+.hero .hero-copy h1{font-size:clamp(28px,3.3vw,42px);line-height:1.18;letter-spacing:-.035em;text-wrap:balance}.hero .hero-copy h1 em{display:block;margin-top:6px}@media(max-width:600px){.hero .hero-copy h1{font-size:30px;line-height:1.2}}
