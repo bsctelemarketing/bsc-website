@@ -37,8 +37,8 @@ export default function DanishHome() {
             </span>
 
             <h1>
-              Gør samtaler på hjemmesiden til{" "}
-              <em>reelle muligheder.</em>
+              Få flere kunder. Book flere aftaler.{" "}
+              <em>Skab vækst i din virksomhed.</em>
             </h1>
 
             <p>
@@ -442,3 +442,4 @@ export default function DanishHome() {
     </main>
   );
 }
+
