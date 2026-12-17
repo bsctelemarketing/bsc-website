@@ -79,23 +79,22 @@ export default function DanishHome() {
                 <div className="visitor">
                   <small>Besøgende på hjemmesiden</small>
                   <p>
-                    Hej! Tilbyder I akut HVAC-service i Brooklyn?
+                    Hej! Jeg vil gerne høre mere om jeres ydelser. Kan jeg booke en tid?
                   </p>
                 </div>
 
                 <div className="agent">
                   <small>BSC AI-assistent</small>
                   <p>
-                    Ja, vi kan hjælpe. Må jeg få dit navn og
-                    telefonnummer, så en tekniker kan kontakte dig?
+                    Selvfølgelig! Hvilken dato og hvilket tidspunkt passer dig bedst?
                   </p>
                 </div>
 
                 <div className="lead-card">
                   <span className="lead-icon">✓</span>
                   <div>
-                    <small>Kvalificeret lead indsamlet</small>
-                    <b>Serviceforespørgsel klar</b>
+                    <small>AI-tidsbestilling</small>
+                    <b>Tidsbestilling i gang</b>
                   </div>
                 </div>
               </div>
@@ -439,5 +438,6 @@ export default function DanishHome() {
     </main>
   );
 }
+
 
 
