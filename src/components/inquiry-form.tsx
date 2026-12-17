@@ -152,10 +152,10 @@ export function InquiryForm({
 
         <select id={`${kind}-plan`} name="plan" defaultValue={defaultPlan}>
           <option value="Self-Service Human Live Chat">
-            {isDanish ? "Selvbetjening med livechat ($15)" : "Self-Service Human Live Chat ($15)"}
+            {isDanish ? "Selvbetjening med livechat (US $15)" : "Self-Service Human Live Chat (US $15)"}
           </option>
           <option value="Self-Service Human + AI">
-            {isDanish ? "Selvbetjening med mennesker + AI ($20)" : "Self-Service Human + AI ($20)"}
+            {isDanish ? "Selvbetjening med mennesker + AI (US $20)" : "Self-Service Human + AI (US $20)"}
           </option>
 
           <option value="BSC Human Chat Agents">
@@ -243,6 +243,7 @@ export function InquiryForm({
     </form>
   );
 }
+
 
 
 

@@ -1,4 +1,4 @@
-import { Cta, PageHero } from "@/components/page-shell";
+﻿import { Cta, PageHero } from "@/components/page-shell";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -20,7 +20,7 @@ export default function How() {
             [
               "01",
               "Vælg jeres servicemodel",
-              "Vælg, om jeres egne medarbejdere, BSC-agenter, AI eller en kombination skal hjælpe de besøgende.",
+              "Tilpas jeres livechat med menneskelig support, AI-assistance eller en kombination af begge, så den passer til jeres virksomheds behov.",
             ],
             [
               "02",

@@ -1,5 +1,5 @@
-import {Cta,PageHero} from "@/components/page-shell";import type {Metadata} from "next";export const metadata:Metadata={title:"How It Works"};
-export default function How(){return <main><PageHero eyebrow="How it works" title="From setup to live conversations—simply." text="We make it easy to add professional chat support without disrupting your current website or workflow."/><section className="section"><div className="container timeline">{[["01","Choose your service model","Decide whether your staff, BSC agents, AI, or a combination will support visitors."],["02","Share your business information","Provide your services, frequently asked questions, hours and lead qualification needs."],["03","Install the website widget","Add a short installation snippet to your website. We provide clear guidance for your site."],["04","Go live and improve","Start receiving conversations, review activity and adjust your coverage as your needs change."]].map(([n,t,d])=><article key={n}><span>{n}</span><div><h2>{t}</h2><p>{d}</p></div></article>)}</div></section><section className="section section-soft">
+﻿import {Cta,PageHero} from "@/components/page-shell";import type {Metadata} from "next";export const metadata:Metadata={title:"How It Works"};
+export default function How(){return <main><PageHero eyebrow="How it works" title="From setup to live conversations—simply." text="We make it easy to add professional chat support without disrupting your current website or workflow."/><section className="section"><div className="container timeline">{[["01","Choose your service model","Customize your live chat experience with human support, AI assistance, or a combination of both to meet your business needs."],["02","Share your business information","Provide your services, frequently asked questions, hours and lead qualification needs."],["03","Install the website widget","Add a short installation snippet to your website. We provide clear guidance for your site."],["04","Go live and improve","Start receiving conversations, review activity and adjust your coverage as your needs change."]].map(([n,t,d])=><article key={n}><span>{n}</span><div><h2>{t}</h2><p>{d}</p></div></article>)}</div></section><section className="section section-soft">
   <div className="container">
     <div className="section-heading">
       <span className="eyebrow">Widget Installation Guide</span>
@@ -130,3 +130,4 @@ export default function How(){return <main><PageHero eyebrow="How it works" titl
   </div>
 </section>
 <Cta/></main>}
+

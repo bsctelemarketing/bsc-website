@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const plans = [
   {
     name: "Selvbetjening med livechat",
-    price: "$15",
+    price: "US $15",
     unit: "pr. chataktiveret bruger / måned",
     text: "Til virksomheder, der ønsker, at deres egne medarbejdere besvarer chats uden AI.",
     items: [
@@ -29,7 +29,7 @@ const plans = [
   },
   {
     name: "Selvbetjening med mennesker + AI",
-    price: "$20",
+    price: "US $20",
     unit: "pr. chataktiveret bruger / måned",
     text: "Til virksomheder, der ønsker, at deres egne medarbejdere besvarer chats med hjælp fra AI.",
     items: [
@@ -150,6 +150,7 @@ export default function Pricing() {
     </main>
   );
 }
+
 
 
 

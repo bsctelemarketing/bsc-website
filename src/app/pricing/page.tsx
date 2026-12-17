@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const plans = [
   {
     name: "Self-Service Human Live Chat",
-    price: "$15",
+    price: "US $15",
     unit: "per chat-enabled user / month",
     text: "For businesses that want their own staff to communicate directly with website visitors without AI.",
     items: [
@@ -29,7 +29,7 @@ const plans = [
   },
   {
     name: "Self-Service Human + AI",
-    price: "$20",
+    price: "US $20",
     unit: "per chat-enabled user / month",
     text: "For businesses that want their own staff to answer chats with AI support.",
     items: [
@@ -156,6 +156,7 @@ export default function Pricing() {
     </main>
   );
 }
+
 
 
 
