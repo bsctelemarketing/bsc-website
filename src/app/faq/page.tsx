@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     question: "What is included in the 2-month free trial?",
-    answer: "The 2-month free trial includes 30 automatic AI responses per month, unlimited human live chats on eligible plans, one agent seat and access to features based on your selected plan. Trial conditions are confirmed before activation."
+    answer: "The 2-month free trial includes 30 automatic AI responses per month on AI-enabled plans, unlimited human live chats on eligible plans, one agent seat and access to features based on your selected plan. Trial conditions are confirmed before activation."
   },
   {
     question: "What happens after I use my 30 free AI responses?",
@@ -90,6 +90,7 @@ export default function FAQPage() {
     </main>
   );
 }
+
 
 
 

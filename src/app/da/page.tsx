@@ -42,7 +42,7 @@ export default function DanishHome() {
             </h1>
 
             <p>
-              BSC Live Chat kombinerer livechat med mennesker, AI-assistance døgnet rundt og automatisk tidsbestilling, så din virksomhed kan besvare kundernes spørgsmål, modtage flere henvendelser og gøre besøgende til kunder. Oplev, hvordan livechat med mennesker, AI-assistance og automatisk tidsbestilling kan hjælpe jer med at skabe flere forretningsmuligheder, før I beslutter jer for at fortsætte. Prøveperioden inkluderer 30 automatiske AI-svar pr. måned, ubegrænset livechat med medarbejdere på relevante planer og én agentplads. 
+              BSC Live Chat kombinerer livechat med mennesker, AI-assistance døgnet rundt og automatisk tidsbestilling, så din virksomhed kan besvare kundernes spørgsmål, modtage flere henvendelser og gøre besøgende til kunder. Oplev, hvordan livechat med mennesker, AI-assistance og automatisk tidsbestilling kan hjælpe jer med at skabe flere forretningsmuligheder, før I beslutter jer for at fortsætte. Prøveperioden inkluderer 30 automatiske AI-svar pr. måned på planer med AI, ubegrænset livechat med medarbejdere på relevante planer og én agentplads. 
             </p>
 
             <div className="button-row">
@@ -438,6 +438,7 @@ export default function DanishHome() {
     </main>
   );
 }
+
 
 
 

@@ -29,7 +29,7 @@ export default async function Trial({
       <PageHero
         eyebrow="2 måneders gratis prøveperiode"
         title="2 måneder gratis – tid til at opleve reelle resultater."
-        text="Oplev, hvordan livechat med medarbejdere, AI-assistance og automatisk tidsbestilling kan hjælpe jeres virksomhed med at skabe flere kundehenvendelser, før I beslutter jer for at fortsætte med den valgte løsning. Prøveperioden inkluderer 30 automatiske AI-svar pr. måned, ubegrænset livechat med medarbejdere på relevante planer og én agentplads."
+        text="Oplev, hvordan livechat med medarbejdere, AI-assistance og automatisk tidsbestilling kan hjælpe jeres virksomhed med at skabe flere kundehenvendelser, før I beslutter jer for at fortsætte med den valgte løsning. Prøveperioden inkluderer 30 automatiske AI-svar pr. måned på planer med AI, ubegrænset livechat med medarbejdere på relevante planer og én agentplads."
       />
 
       <section className="section">
@@ -78,4 +78,5 @@ export default async function Trial({
     </main>
   );
 }
+
 

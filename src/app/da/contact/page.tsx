@@ -41,7 +41,7 @@ export default async function Contact({
 
             <p>
               Har I spørgsmål om tjenester, priser, installation eller den
-              gratis prøveperiode på 2 måneder med 30 automatiske AI-svar pr. måned? Vi er klar til at hjælpe.
+              gratis prøveperiode på 2 måneder med 30 automatiske AI-svar pr. måned på planer med AI? Vi er klar til at hjælpe.
             </p>
 
             <div className="contact-item">
@@ -81,3 +81,4 @@ export default async function Contact({
     </main>
   );
 }
+

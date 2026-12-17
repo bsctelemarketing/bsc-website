@@ -9,13 +9,32 @@ export const metadata: Metadata = {
 
 const plans = [
   {
+    name: "Selvbetjening med livechat",
+    price: "$15",
+    unit: "pr. chataktiveret bruger / måned",
+    text: "Til virksomheder, der ønsker, at deres egne medarbejdere besvarer chats uden AI.",
+    items: [
+      "Kundeadministrator- eller agentkonto",
+      "Ubegrænset livechat med medarbejdere",
+      "Adgang fra mobil og computer",
+      "Sporing af besøgende på hjemmesiden",
+      "Kundetilfredshedsundersøgelser",
+      "Manuel tidsbestilling",
+      "Adgang til samtaler og leads",
+      "2 måneders gratis prøveperiode",
+      "Livechat-widget med jeres virksomhedsnavn",
+      "Ingen bindingsperiode",
+      "AI-funktioner er ikke inkluderet",
+    ],
+  },
+  {
     name: "Selvbetjening med mennesker + AI",
     price: "$20",
     unit: "pr. chataktiveret bruger / måned",
     text: "Til virksomheder, der ønsker, at deres egne medarbejdere besvarer chats med hjælp fra AI.",
     items: [
       "Kundeadministrator- eller agentkonto",
-      "AI-assisterede chatfunktioner",
+      "AI-assisterede chatfunktioner", "400 automatiske AI-svar pr. måned ved betalt abonnement", "30 automatiske AI-svar pr. måned i prøveperioden",
       "AI-drevet tidsbestilling døgnet rundt",
       "Tidsbestilling via virksomhedens egne chatmedarbejdere",
       "Administration af aftaler og tidsbestilling",
@@ -95,14 +114,14 @@ export default function Pricing() {
             for at engagere besøgende på hjemmesiden, skabe
             flere kundehenvendelser, automatisere tidsbestilling
             og vurdere resultaterne, før I beslutter jer for at
-            fortsætte. Prøveperioden inkluderer 30 automatiske AI-svar pr. måned, ubegrænset livechat med medarbejdere på relevante planer og én agentplads.
+            fortsætte. Prøveperioden inkluderer én agentplads og ubegrænset livechat med medarbejdere på relevante planer. Prøveperioder med AI inkluderer 30 automatiske AI-svar pr. måned.
           </p>
         </div>
 
         <div className="container price-grid">
           {plans.map((p, i) => (
             <article
-              className={i === 0 ? "price-card featured" : "price-card"}
+              className={i === 1 ? "price-card featured" : "price-card"}
               key={p.name}
             >
               <h3>{p.name}</h3>
@@ -113,7 +132,7 @@ export default function Pricing() {
               <CheckList items={p.items} />
 
               <Link className="button" href="/da/free-trial">
-                {i === 0
+                {i < 2
                   ? "Start 2 måneders gratis prøveperiode"
                   : "Anmod om 2 måneders prøveperiode"}
               </Link>
@@ -131,4 +150,6 @@ export default function Pricing() {
     </main>
   );
 }
+
+
 

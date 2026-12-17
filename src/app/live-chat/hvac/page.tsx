@@ -143,7 +143,7 @@ export default function HVACLiveChatPage() {
           <div className="control-panel">
             <h3>Start with 2 months of free live chat</h3>
             <CheckList items={[
-              "30 automatic AI responses per month",
+              "30 automatic AI responses per month on AI-enabled plans",
               "Unlimited human live chats on eligible plans",
               "1 agent seat",
               "No fixed contract",
@@ -209,6 +209,7 @@ export default function HVACLiveChatPage() {
     </main>
   );
 }
+
 
 
 

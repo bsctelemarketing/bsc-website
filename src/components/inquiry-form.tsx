@@ -88,13 +88,13 @@ export function InquiryForm({
       <div className="field full">
         <strong>
           {isDanish
-            ? "2 måneder gratis – tid til at opleve reelle resultater. Inkluderer 30 automatiske AI-svar pr. måned, ubegrænset livechat på relevante planer og én agentplads."
+            ? "2 måneder gratis – tid til at opleve reelle resultater. Inkluderer 30 automatiske AI-svar pr. måned på planer med AI, ubegrænset livechat på relevante planer og én agentplads."
             : "2 Months Free — Real Time to See Real Results."}
         </strong>
         <p>
           {isDanish
             ? "Oplev fordelene ved BSC Live Chat, og vurder resultaterne for din virksomhed, før du vælger at fortsætte."
-            : "Experience the benefits of BSC Live Chat and evaluate the results for your business before deciding to continue. The trial includes 30 automatic AI responses per month, unlimited human live chats on eligible plans and one agent seat."}
+            : "Experience the benefits of BSC Live Chat and evaluate the results for your business before deciding to continue. The trial includes 30 automatic AI responses per month on AI-enabled plans, unlimited human live chats on eligible plans and one agent seat."}
         </p>
       </div>
 
@@ -151,8 +151,11 @@ export function InquiryForm({
         </label>
 
         <select id={`${kind}-plan`} name="plan" defaultValue={defaultPlan}>
+          <option value="Self-Service Human Live Chat">
+            {isDanish ? "Selvbetjening med livechat ($15)" : "Self-Service Human Live Chat ($15)"}
+          </option>
           <option value="Self-Service Human + AI">
-            {isDanish ? "Selvbetjening med mennesker + AI" : "Self-Service Human + AI"}
+            {isDanish ? "Selvbetjening med mennesker + AI ($20)" : "Self-Service Human + AI ($20)"}
           </option>
 
           <option value="BSC Human Chat Agents">
@@ -240,5 +243,9 @@ export function InquiryForm({
     </form>
   );
 }
+
+
+
+
 
 

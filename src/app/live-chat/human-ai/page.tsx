@@ -147,7 +147,7 @@ export default function HumanAiLiveChat() {
 
             <CheckList items={[
               "$0 monthly subscription fee for 2 months",
-              "30 automatic AI responses per month",
+              "30 automatic AI responses per month on AI-enabled plans",
               "Unlimited human live chats on eligible plans",
               "One agent seat",
               "No credit card required",
@@ -187,6 +187,7 @@ export default function HumanAiLiveChat() {
     </main>
   );
 }
+
 
 
 

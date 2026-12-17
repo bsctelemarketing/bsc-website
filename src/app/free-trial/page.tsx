@@ -29,7 +29,7 @@ export default async function Trial({
       <PageHero
         eyebrow="2-Month Free Trial"
         title="2 Months Free — Real Time to See Real Results."
-        text="Experience how human live chat, AI assistance and automated appointment booking can help your business capture more opportunities before deciding to continue with your chosen plan. The trial includes 30 automatic AI responses per month, unlimited human live chats on eligible plans and one agent seat."
+        text="Experience how human live chat, AI assistance and automated appointment booking can help your business capture more opportunities before deciding to continue with your chosen plan. The trial includes 30 automatic AI responses per month on AI-enabled plans, unlimited human live chats on eligible plans and one agent seat."
       />
 
       <section className="section">
@@ -76,4 +76,5 @@ export default async function Trial({
     </main>
   );
 }
+
 

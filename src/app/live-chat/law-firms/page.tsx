@@ -269,7 +269,7 @@ export default function LawFirmsLiveChatPage() {
 
             <CheckList items={[
               "$0 monthly subscription fee for 2 months",
-              "30 automatic AI responses per month",
+              "30 automatic AI responses per month on AI-enabled plans",
               "Unlimited human live chats on eligible plans",
               "1 agent seat",
               "No fixed contract",
@@ -361,6 +361,7 @@ export default function LawFirmsLiveChatPage() {
     </main>
   );
 }
+
 
 
 

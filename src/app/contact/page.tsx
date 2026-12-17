@@ -46,7 +46,7 @@ export default async function Contact({
 
             <p>
               Questions about services, pricing, installation or the
-              2-month free trial with 30 automatic AI responses per month? We&apos;re ready to help.
+              2-month free trial with 30 automatic AI responses per month on AI-enabled plans? We&apos;re ready to help.
             </p>
 
             <div className="contact-item">
@@ -85,4 +85,5 @@ export default async function Contact({
     </main>
   );
 }
+
 

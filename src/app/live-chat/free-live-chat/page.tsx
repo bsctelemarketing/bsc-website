@@ -1,4 +1,4 @@
-
+﻿
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, CheckList } from "@/components/page-shell";
@@ -6,7 +6,7 @@ import { PageHero, CheckList } from "@/components/page-shell";
 export const metadata: Metadata = {
   title: "Free Live Chat for Websites | 2-Month Free Trial",
   description:
-    "Try free website live chat for 2 months with BSC. Get human live chat, 30 automatic AI responses per month, lead capture and AI appointment booking.",
+    "Try free website live chat for 2 months with BSC. Get human live chat, 30 automatic AI responses per month on AI-enabled plans, lead capture and AI appointment booking.",
   alternates: {
     canonical:
       "https://www.bsctelemarketing.com/live-chat/free-live-chat",
@@ -65,7 +65,7 @@ const faqs = [
   {
     question: "What is included in the free live chat trial?",
     answer:
-      "The trial includes 30 automatic AI responses per month, one agent seat and unlimited human live chats on eligible plans. Additional features depend on your selected service plan.",
+      "The trial includes 30 automatic AI responses per month on AI-enabled plans, one agent seat and unlimited human live chats on eligible plans. Additional features depend on your selected service plan.",
   },
   {
     question: "Can I use live chat on my phone?",
@@ -125,7 +125,7 @@ export default function FreeLiveChat() {
             <CheckList
               items={[
                 "2 months without monthly subscription fees",
-                "30 automatic AI responses per month",
+                "30 automatic AI responses per month on AI-enabled plans",
                 "Unlimited human live chats on eligible plans",
                 "One agent seat",
                 "Website live chat widget",
@@ -334,3 +334,4 @@ export default function FreeLiveChat() {
     </main>
   );
 }
+

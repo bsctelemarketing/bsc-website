@@ -12,7 +12,7 @@ export default function Services() {
       <PageHero
         eyebrow="Tjenester"
         title="Fleksibel livechat til den måde, I arbejder på."
-        text="Kombinér menneskelig support med praktiske AI-værktøjer for at give alle besøgende på hjemmesiden hurtigere og mere hjælpsomme svar. 2 måneder gratis - tid til at opleve reelle resultater. Prøveperioden inkluderer 30 automatiske AI-svar pr. måned."
+        text="Kombinér menneskelig support med praktiske AI-værktøjer for at give alle besøgende på hjemmesiden hurtigere og mere hjælpsomme svar. 2 måneder gratis - tid til at opleve reelle resultater. Prøveperioden inkluderer 30 automatiske AI-svar pr. måned på planer med AI."
       />
 
       <section className="section">
@@ -229,5 +229,6 @@ export default function Services() {
     </main>
   );
 }
+
 
 

@@ -184,7 +184,7 @@ export default function PlumbersLiveChatPage() {
             <h3>Try BSC Live Chat free for 2 months</h3>
 
             <CheckList items={[
-              "30 automatic AI responses per month",
+              "30 automatic AI responses per month on AI-enabled plans",
               "Unlimited human live chats on eligible plans",
               "1 agent seat",
               "No fixed contract",
@@ -286,6 +286,7 @@ export default function PlumbersLiveChatPage() {
     </main>
   );
 }
+
 
 
 

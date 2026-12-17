@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     question: "Hvad indeholder den gratis prøveperiode på 2 måneder?",
-    answer: "Den gratis prøveperiode inkluderer 30 automatiske AI-svar pr. måned, ubegrænset livechat med medarbejdere på relevante planer, én agentplads og adgang til funktioner i den valgte plan. Vilkårene bekræftes før aktivering."
+    answer: "Den gratis prøveperiode inkluderer 30 automatiske AI-svar pr. måned på planer med AI, ubegrænset livechat med medarbejdere på relevante planer, én agentplads og adgang til funktioner i den valgte plan. Vilkårene bekræftes før aktivering."
   },
   {
     question: "Hvad sker der, når de 30 gratis AI-svar er brugt?",
@@ -90,6 +90,7 @@ export default function DanishFAQPage() {
     </main>
   );
 }
+
 
 
 

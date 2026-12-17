@@ -9,13 +9,32 @@ export const metadata: Metadata = {
 
 const plans = [
   {
+    name: "Self-Service Human Live Chat",
+    price: "$15",
+    unit: "per chat-enabled user / month",
+    text: "For businesses that want their own staff to communicate directly with website visitors without AI.",
+    items: [
+      "Client administrator or agent seat",
+      "Unlimited human live chats",
+      "Mobile and desktop access",
+      "Website visitor tracking",
+      "Customer satisfaction surveys",
+      "Manual appointment booking",
+      "Conversation and lead access",
+      "2-month free trial",
+      "Live chat widget branded with your company name",
+      "No fixed contract",
+      "AI features not included",
+    ],
+  },
+  {
     name: "Self-Service Human + AI",
     price: "$20",
     unit: "per chat-enabled user / month",
     text: "For businesses that want their own staff to answer chats with AI support.",
     items: [
       "Client administrator or agent seat",
-      "AI-assisted chat features",
+      "AI-assisted chat features", "400 automatic AI responses per month on paid subscription", "30 automatic AI responses per month during free trial",
       "24/7 AI-powered appointment booking",
       "Human appointment booking by your own chat agents",
       "Appointment management and scheduling",
@@ -94,7 +113,7 @@ export default function Pricing() {
             Our 2-month trial gives you time to engage website
             visitors, capture opportunities, automate appointment
             booking and evaluate the results for your business
-            before deciding to continue. The trial includes 30 automatic AI responses per month, unlimited human live chats on eligible plans and one agent seat.
+            before deciding to continue. The trial includes one agent seat and unlimited human live chats on eligible plans. AI-enabled trials include 30 automatic AI responses per month.
           </p>
 
           <p>
@@ -109,7 +128,7 @@ export default function Pricing() {
         <div className="container price-grid">
           {plans.map((p, i) => (
             <article
-              className={i === 0 ? "price-card featured" : "price-card"}
+              className={i === 1 ? "price-card featured" : "price-card"}
               key={p.name}
             >
               <h3>{p.name}</h3>
@@ -120,7 +139,7 @@ export default function Pricing() {
               <CheckList items={p.items} />
 
               <Link className="button" href="/free-trial">
-                {i === 0
+                {i < 2
                   ? "Start Your 2-Month Free Trial"
                   : "Request Your 2-Month Trial"}
               </Link>
@@ -137,4 +156,6 @@ export default function Pricing() {
     </main>
   );
 }
+
+
 
